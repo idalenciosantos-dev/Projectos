@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechStart: tecnologia para iniciantes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#inicio">TechStart</a>
+    <button id="btnMenu" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#inicio">Início</a>
+      <a href="#aprender">Aprender</a>
+      <a href="#teste">Teste</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <h1>Comece a criar para a web</h1>
+      <p>Três linguagens, um primeiro site. Experimente agora mesmo.</p>
+      <button id="btnCor" class="botao">Mudar a cor néon</button>
+    </section>
+
+    <section id="aprender">
+      <h2>O que vai aprender</h2>
+      <div class="cartoes">
+        <article><h3>HTML</h3><p>A estrutura: títulos, textos, botões e ligações.</p></article>
+        <article><h3>CSS</h3><p>A aparência: cores, tamanhos e organização na tela.</p></article>
+        <article><h3>JavaScript</h3><p>A ação: o que acontece quando se clica.</p></article>
+      </div>
+    </section>
+
+    <section id="teste">
+      <h2>Faça um teste</h2>
+      <form id="form">
+        <label for="nome">O seu nome</label>
+        <input id="nome" type="text" placeholder="Escreva aqui">
+        <button class="botao" type="submit">Dizer olá</button>
+      </form>
+      <p id="resposta" role="status"></p>
+    </section>
+  </main>
+
+  <footer>Feito com HTML, CSS e JavaScript.</footer>
+  <script src="script.js"></script>
+</body>
+</html>

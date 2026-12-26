@@ -1,0 +1,52 @@
+/* Cores do site: altere aqui para testar */
+:root {
+  --preto: #05070d;
+  --cinza: #151b29;
+  --cinza-claro: #9aa6bd;
+  --branco: #f4f7ff;
+  --azul: #1f5bff;
+  --neon: #00e5ff;
+  --vermelho: #ff2e4d;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: "Space Grotesk", Arial, sans-serif; background: var(--preto); color: var(--branco); line-height: 1.6; }
+
+/* Cabeçalho */
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 1rem 6%; border-bottom: 2px solid var(--azul); position: sticky; top: 0; background: var(--preto); }
+.logo { color: var(--neon); font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+nav a { color: var(--branco); text-decoration: none; margin-left: 1.5rem; }
+nav a:hover { color: var(--neon); }
+#btnMenu { display: none; background: none; color: var(--neon); border: 1px solid var(--neon); border-radius: 6px; padding: .4rem .8rem; }
+
+/* Secções */
+section { padding: 4rem 6%; max-width: 1000px; margin: auto; scroll-margin-top: 4rem; }
+.hero { padding-top: 6rem; padding-bottom: 6rem; }
+h1 { font-size: clamp(2.2rem, 7vw, 4rem); line-height: 1.1; text-shadow: 0 0 18px var(--neon); }
+h2 { margin-bottom: 1.5rem; }
+.hero p { color: var(--cinza-claro); margin: 1rem 0 2rem; }
+
+.botao { background: var(--azul); color: var(--branco); border: 2px solid var(--neon); border-radius: 8px; padding: .8rem 1.4rem; font: inherit; cursor: pointer; }
+.botao:hover { background: var(--vermelho); border-color: var(--vermelho); }
+
+/* Cartões */
+.cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+article { background: var(--cinza); padding: 1.5rem; border-radius: 10px; border-top: 4px solid var(--neon); }
+article:nth-child(2) { border-color: var(--azul); }
+article:nth-child(3) { border-color: var(--vermelho); }
+
+/* Formulário */
+form { display: grid; gap: .8rem; max-width: 360px; }
+input { padding: .8rem; border-radius: 8px; border: 1px solid var(--cinza-claro); background: var(--cinza); color: var(--branco); font: inherit; }
+#resposta { margin-top: 1rem; color: var(--neon); }
+
+footer { text-align: center; padding: 1.5rem; background: var(--cinza); color: var(--cinza-claro); }
+
+/* Telemóvel */
+@media (max-width: 600px) {
+  #btnMenu { display: block; }
+  nav { display: none; width: 100%; }
+  nav.aberto { display: grid; }
+  nav a { margin: .5rem 0 0; }
+}
